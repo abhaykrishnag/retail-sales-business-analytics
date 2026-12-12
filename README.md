@@ -89,6 +89,18 @@ retail-sales-business-analytics/
 └── README.md
 ```
 
+## Dashboard Preview
+
+### 1. Sales Overview
+![Sales Overview](screenshots/sale-performance.png)
+
+### 2. Product Performance
+![Product Performance](screenshots/product-performance.png)
+
+### 3. Regional Performance
+![Regional Performance](screenshots/regional-performance.png)
+
+
 ## How to Explore the Project
 
 1. Clone or download this repository.
