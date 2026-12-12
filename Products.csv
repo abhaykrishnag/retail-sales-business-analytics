@@ -1,0 +1,41 @@
+ProductID,ProductName,Category,UnitCost,UnitPrice
+1,Electronics Product 01,Electronics,2458,3366.08
+2,Electronics Product 02,Electronics,19405,30646.3
+3,Electronics Product 03,Electronics,2377,2845.48
+4,Electronics Product 04,Electronics,17509,28676.44
+5,Electronics Product 05,Electronics,18459,28482.83
+6,Electronics Product 06,Electronics,19088,23173.92
+7,Electronics Product 07,Electronics,21033,28087.45
+8,Electronics Product 08,Electronics,11397,18387.72
+9,Home Product 01,Home & Kitchen,19593,30592.13
+10,Home Product 02,Home & Kitchen,16185,22201.08
+11,Home Product 03,Home & Kitchen,11398,16268.28
+12,Home Product 04,Home & Kitchen,5874,6942.53
+13,Home Product 05,Home & Kitchen,21492,31503.67
+14,Home Product 06,Home & Kitchen,20733,31701.67
+15,Home Product 07,Home & Kitchen,17587,28760.88
+16,Home Product 08,Home & Kitchen,9024,14407.36
+17,Fashion Product 01,Fashion,17028,21239.35
+18,Fashion Product 02,Fashion,19514,26994.9
+19,Fashion Product 03,Fashion,12570,15425.21
+20,Fashion Product 04,Fashion,1334,1989.69
+21,Fashion Product 05,Fashion,23082,37710.33
+22,Fashion Product 06,Fashion,18682,24527.83
+23,Fashion Product 07,Fashion,22662,31381.84
+24,Fashion Product 08,Fashion,9418,11722.92
+25,Sports Product 01,Sports,11707,16247.59
+26,Sports Product 02,Sports,3465,4377.87
+27,Sports Product 03,Sports,14221,19462.52
+28,Sports Product 04,Sports,16827,26356.79
+29,Sports Product 05,Sports,15836,20684.72
+30,Sports Product 06,Sports,17581,27534.13
+31,Sports Product 07,Sports,11021,14809.35
+32,Sports Product 08,Sports,20167,26099.41
+33,Books Product 01,Books,6179,7537.62
+34,Books Product 02,Books,17141,21425.46
+35,Books Product 03,Books,20171,31133.18
+36,Books Product 04,Books,432,640.41
+37,Books Product 05,Books,11921,18362.69
+38,Books Product 06,Books,17702,24419.16
+39,Books Product 07,Books,12763,15569.56
+40,Books Product 08,Books,14326,17295.28
