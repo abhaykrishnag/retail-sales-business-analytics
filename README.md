@@ -82,7 +82,7 @@ retail-sales-business-analytics/
 ├── Targets.csv
 │
 ├── screenshots/
-│   ├── sales-overview.png
+│   ├── sales-performace.png
 │   ├── product-performance.png
 │   └── regional-performance.png
 │
